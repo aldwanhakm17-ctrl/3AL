@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض صور وفيديوهات فندق لوفينغ هومز - صور المرافق والكلاب السعيدة وجلسات السبا والغرف الفاخرة">
+    <meta name="keywords" content="معرض صور كلاب,صور فندق كلاب,فيديوهات كلاب,لوفينغ هومز معرض">
+    <title data-i18n="showroom.title">المعرض - لوفينغ هومز</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="accessibility-toolbar">
+        <button class="accessibility-btn" id="text-increase" title="تكبير النص">أ+</button>
+        <button class="accessibility-btn" id="text-decrease" title="تصغير النص">أ-</button>
+        <button class="accessibility-btn" id="text-reset" title="إعادة تعيين">↺</button>
+        <button class="accessibility-btn screen-reader" id="screen-reader" title="القارئ الصوتي">🔊</button>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🐾</div>
+                <span class="logo-text" data-i18n="logo">لوفينغ هومز</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" data-i18n="nav.home">الرئيسية</a></li>
+                    <li><a href="facilities.html" class="nav-link" data-i18n="nav.facilities">المرافق</a></li>
+                    <li><a href="packages.html" class="nav-link" data-i18n="nav.packages">الباقات</a></li>
+                    <li><a href="about.html" class="nav-link" data-i18n="nav.about">من نحن</a></li>
+                    <li><a href="showroom.html" class="nav-link active" data-i18n="nav.showroom">المعرض</a></li>
+                    <li><a href="faqs.html" class="nav-link" data-i18n="nav.faqs">الأسئلة الشائعة</a></li>
+                    <li><a href="help.html" class="nav-link" data-i18n="nav.help">المساعدة</a></li>
+                    <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="lang-toggle">
+                  <button class="lang-btn active" data-lang="ar">AR</button>
+                  <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" title="تبديل الوضع">🌙</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-bg-image"></div>
+        <div class="hero-video">
+            <video autoplay muted loop playsinline class="hero-video-bg">
+                <source src="video/videoplayback.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="showroom.title">معرضنا</h1>
+            <p data-i18n="showroom.subtitle" style="font-size: 1.3rem; margin-top: 1rem;">شاهد بنفسك حياة الكلاب السعيدة في لوفينغ هومز</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-buttons scroll-animate">
+                <button class="filter-btn active" data-filter="all" data-i18n="showroom.filter.all">الكل</button>
+                <button class="filter-btn" data-filter="facilities" data-i18n="showroom.filter.facilities">المرافق</button>
+                <button class="filter-btn" data-filter="dogs" data-i18n="showroom.filter.dogs">الكلاب السعيدة</button>
+                <button class="filter-btn" data-filter="spa" data-i18n="showroom.filter.spa">السبا</button>
+                <button class="filter-btn" data-filter="rooms" data-i18n="showroom.filter.rooms">الغرف الفاخرة</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/Barber shop.png" alt="صالة الحلاقة" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.barber">صالة الحلاقة</div>
+                </div>
+                <div class="gallery-item large" data-category="facilities">
+                    <img src="images/Spa.png" alt="المنتجع الصحي" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.spa">المنتجع الصحي</div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/Waiting hall.png" alt="قاعة الانتظار" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.waiting">قاعة الانتظار</div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/Hotel entrance.png" alt="مدخل الفندق" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.entrance">مدخل الفندق</div>
+                </div>
+                
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/Dog playing.png" alt="كلب يلعب" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.playing">كلب يلعب</div>
+                </div>
+                <div class="gallery-item wide" data-category="dogs">
+                    <img src="images/Dog in the pasture.png" alt="كلاب في المرعى" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.pasture">كلاب في المرعى</div>
+                </div>
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/Dog running.png" alt="كلب يركض" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.running">كلب يركض</div>
+                </div>
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/Happy dog.png" alt="كلب سعيد" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.happy">كلب سعيد</div>
+                </div>
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/Dogs competing.png" alt="كلاب تتنافس" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.competing">كلاب تتنافس</div>
+                </div>
+                
+                <div class="gallery-item" data-category="spa">
+                    <img src="images/Dog massage.png" alt="تدليك كلب" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.massage">تدليك كلب</div>
+                </div>
+                <div class="gallery-item" data-category="spa">
+                    <img src="images/Warm bath.png" alt="حمام دافئ" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.bath">حمام دافئ</div>
+                </div>
+                <div class="gallery-item" data-category="spa">
+                    <img src="images/Caring for fur.png" alt="العناية بالفراء" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.fur">العناية بالفراء</div>
+                </div>
+                <div class="gallery-item" data-category="spa">
+                    <img src="images/Spa session.png" alt="جلسة سبا" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.session">جلسة سبا</div>
+                </div>
+                
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/Royal Suite.png" alt="الجناح الملكي" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.royal">الجناح الملكي</div>
+                </div>
+                <div class="gallery-item wide" data-category="rooms">
+                    <img src="images/Balcony room.png" alt="غرفة بلكونة" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.balcony">غرفة بلكونة</div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/Luxury dog bed.png" alt="سرير كلب فاخر" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.bed">سرير كلب فاخر</div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/Room with TV.png" alt="غرفة مع تلفزيون" class="gallery-img">
+                    <div class="gallery-overlay" data-i18n="showroom.gallery.tv">غرفة مع تلفزيون</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--gradient-primary); color: white;">
+        <div class="container text-center">
+            <h2 class="scroll-animate" data-i18n="cta.title" style="color: white;">هل أعجبك ما رأيته؟</h2>
+            <p class="scroll-animate" data-i18n="cta.subtitle" style="font-size: 1.2rem; margin-bottom: 2rem;">احجز الآن وأترك كلبك يختبر بنفسه</p>
+            <a href="packages.html" class="btn btn-secondary scroll-animate" data-i18n="cta.btn.packages">شاهد الباقات</a>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">✕</button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">❮</button>
+            <img src="" alt="" class="lightbox-image" id="lightbox-image">
+            <button class="lightbox-nav lightbox-next" id="lightbox-next">❯</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4 data-i18n="logo">لوفينغ هومز</h4>
+                    <p data-i18n="footer.about">فندق الكلاب الفاخر في هونج كونج، نوفر رعاية استثنائية وحصرية لكلبك العزيز.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quicklinks">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                        <li><a href="facilities.html" data-i18n="nav.facilities">المرافق</a></li>
+                        <li><a href="packages.html" data-i18n="nav.packages">الباقات</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.services">خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="facilities.html" data-i18n="footer.grooming">صالة الحلاقة</a></li>
+                        <li><a href="facilities.html" data-i18n="footer.rooms">الأجنحة الفاخرة</a></li>
+                        <li><a href="facilities.html" data-i18n="footer.pastures">المراعي الخارجية</a></li>
+                        <li><a href="facilities.html" data-i18n="footer.vet">الرعاية البيطرية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.contact">اتصل بنا</h4>
+                    <p data-i18n="footer.address">📍 هونج كونج - سنترال - برج سنترال</p>
+                    <p data-i18n="footer.phone">📞 +٨٥٢ ١٢٣٤ ٥٦٧٨</p>
+                    <p data-i18n="footer.email">✉️ info@lovinghomes.hk</p>
+                    <p data-i18n="footer.hours">🕐 الاستقبال ٢٤ ساعة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© ٢٠٢٤ لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

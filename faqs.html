@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="الأسئلة الشائعة حول خدمات فندق لوفينغ هومز - حجز، باقات، رعاية صحية، مرافق، طعام">
+    <meta name="keywords" content="أسئلة شائعة,حجز فندق كلاب,باقات كلاب,رعاية بيطرية,أسئلة عن كلاب">
+    <title>الأسئلة الشائعة - لوفينغ هومز</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="accessibility-toolbar">
+        <button class="accessibility-btn" id="text-increase" title="تكبير النص">أ+</button>
+        <button class="accessibility-btn" id="text-decrease" title="تصغير النص">أ-</button>
+        <button class="accessibility-btn" id="text-reset" title="إعادة تعيين">↺</button>
+        <button class="accessibility-btn screen-reader" id="screen-reader" title="القارئ الصوتي">🔊</button>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🐾</div>
+                <span class="logo-text">لوفينغ هومز</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="facilities.html" class="nav-link">المرافق</a></li>
+                    <li><a href="packages.html" class="nav-link">الباقات</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="showroom.html" class="nav-link">المعرض</a></li>
+                    <li><a href="faqs.html" class="nav-link active">الأسئلة الشائعة</a></li>
+                    <li><a href="help.html" class="nav-link">المساعدة</a></li>
+                    <li><a href="contact.html" class="nav-link">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" title="تبديل الوضع">🌙</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">الأسئلة الشائعة</h1>
+            <p style="font-size: 1.3rem; margin-top: 1rem;">إجابات على أكثر الأسئلة شيوعاً</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="faq-search scroll-animate">
+                <input type="text" id="faq-search-input" placeholder="ابحث عن سؤالك...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="filter-buttons scroll-animate">
+                <button class="filter-btn active faq-category-btn" data-category="all">الكل</button>
+                <button class="filter-btn faq-category-btn" data-category="booking">الحجز</button>
+                <button class="filter-btn faq-category-btn" data-category="packages">الباقات</button>
+                <button class="filter-btn faq-category-btn" data-category="healthcare">الرعاية الصحية</button>
+                <button class="filter-btn faq-category-btn" data-category="facilities">المرافق</button>
+                <button class="filter-btn faq-category-btn" data-category="food">الطعام</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="faq-category scroll-animate">
+                <h3 class="faq-category-title">الأسئلة المتعلقة بالحجز</h3>
+                
+                <div class="faq-item" data-category="booking">
+                    <div class="faq-question">كيف يمكنني حجز مكان لكلبي؟</div>
+                    <div class="faq-answer">
+                        <p>يمكنك الحجز من خلال نموذج الاتصال في صفحة اتصل بنا، أو الاتصال المباشر على الرقم +٨٥٢ ١٢٣٤ ٥٦٧٨، أو عبر الواتساب، أو زيارة الفندق مباشرة. ننصح بالحجز قبل أسبوع على الأقل.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="booking">
+                    <div class="faq-question">ما هي المستندات المطلوبة للتسجيل؟</div>
+                    <div class="faq-answer">
+                        <p>تشمل المستندات المطلوبة: شهادة تطعيمات سارية، سجل صحي حديث خلال ٦ أشهر، بطاقة هوية المالك، وأي تقارير طبية خاصة بكلبك.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="booking">
+                    <div class="faq-question">هل يمكنني زيارة كلبي أثناء إقامته؟</div>
+                    <div class="faq-answer">
+                        <p>نعم، يمكنك الزيارة في أي وقت خلال أوقات العمل الرسمية من ٨ صباحاً إلى ٨ مساءً. نرحب بزيارتك دائماً.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="booking">
+                    <div class="faq-question">ما هي سياسة الإلغاء؟</div>
+                    <div class="faq-answer">
+                        <p>الإلغاء قبل ٤٨ ساعة: استرداد كامل</p>
+                        <p>الإلغاء خلال ٢٤-٤٨ ساعة: استرداد ٥٠٪</p>
+                        <p>الإلغاء خلال ٢٤ ساعة: لا يوجد استرداد</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="faq-category scroll-animate">
+                <h3 class="faq-category-title">الأسئلة المتعلقة بالباقات</h3>
+                
+                <div class="faq-item" data-category="packages">
+                    <div class="faq-question">ما الفرق بين الباقات؟</div>
+                    <div class="faq-answer">
+                        <p><strong>الباقة اليومية (٨٩ دولار):</strong> تشمل نشاطين، منطقة لعب خارجية، وجبتان، إشراف متخصص.</p>
+                        <p><strong>الباقة الكلاسيكية (١٤٩ دولار):</strong> تشمل ٣ أنشطة، حظيرة داخلية، جلسة حلاقة، ٣ وجبات، تحديثات صور.</p>
+                        <p><strong>الباقة المميزة (٢٤٩ دولار):</strong> تشمل ٤ أنشطة حصرية، مساحة عشب خاصة، تحديثات فيديو يومية، جلسة سبا يومية، كاميرا مباشرة.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="packages">
+                    <div class="faq-question">هل هناك خصومات للإقامات الطويلة؟</div>
+                    <div class="faq-answer">
+                        <p>نعم! الإقامة الأسبوعية获得 خصم ١٥٪ (٥٤٩ دولار بدلاً من ٦٢٣ دولار)</p>
+                        <p>الإقامة الشهرية获得 خصم ٣٠٪ (١٩٩٩ دولار بدلاً من ٢٤٩٠ دولار)</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="packages">
+                    <div class="faq-question">هل يوجد خصم للكلاب المتعددة؟</div>
+                    <div class="faq-answer">
+                        <p>نعم! الكلب الثاني获得 خصم ١٠٪ والكلب الثالث获得 خصم ١٥٪.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="faq-category scroll-animate">
+                <h3 class="faq-category-title">الأسئلة المتعلقة بالرعاية الصحية</h3>
+                
+                <div class="faq-item" data-category="healthcare">
+                    <div class="faq-question">هل يوجد طبيب بيطري في الفندق؟</div>
+                    <div class="faq-answer">
+                        <p>نعم، لدينا فريق بيطري متكامل على مدار الساعة طوال أيام الأسبوع. يتواجدون في الفندق دائماً لضمان رعاية طبية فورية.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="healthcare">
+                    <div class="faq-question">ماذا لو مرض كلبي أثناء الإقامة؟</div>
+                    <div class="faq-answer">
+                        <p>سيتم فحص كلبك فوراً من قبل طبيبنا البيطري وسيتم إبلاغك فوراً بأي حالة طبية. إذا لزم الأمر، سيتم نقل كلبك إلى مستشفى بيطري متخصص.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="healthcare">
+                    <div class="faq-question">هل تقدمون خدمات للكلاب الكبيرة في السن؟</div>
+                    <div class="faq-answer">
+                        <p>نعم، لدينا برنامج خاص للكلاب الكبيرة يشمل فحوصات يومية، رعاية مكثفة، نظام غذائي خاص، وأماكن استراحة مريحة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="faq-category scroll-animate">
+                <h3 class="faq-category-title">الأسئلة المتعلقة بالمرافق والطعام</h3>
+                
+                <div class="faq-item" data-category="facilities">
+                    <div class="faq-question">هل المرافق منفصلة للكلاب الكبيرة والصغيرة؟</div>
+                    <div class="faq-answer">
+                        <p>نعم، لدينا مناطق لعب منفصلة وغرف بأحجام مختلفة تناسب كل حجم من الكلاب.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="food">
+                    <div class="faq-question">هل يمكنني إحضار طعام خاص لكلبي؟</div>
+                    <div class="faq-answer">
+                        <p>نعم، يمكنك إحضار طعام خاص لكلبك مع تعليمات واضحة حول الكمية والمواعيد. سنتبع تعليماتك بدقة.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-category="food">
+                    <div class="faq-question">كم مرة يتم إطعام الكلاب؟</div>
+                    <div class="faq-answer">
+                        <p>الجراء: ٣-٤ مرات يومياً</p>
+                        <p>الكلاب البالغة: مرتين يومياً</p>
+                        <p>الكلاب الكبيرة في السن: ٣ وجبات صغيرة يومياً</p>
+                        <p>نوفر أيضاً مياه نقية متوفرة طوال اليوم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-cta scroll-animate">
+        <div class="container">
+            <h3>لم تجد سؤالك؟</h3>
+            <p>فريقنا جاهز للإجابة على جميع استفساراتك</p>
+            <div class="contact-cta-buttons">
+                <a href="contact.html" class="btn btn-secondary">تواصل معنا</a>
+                <a href="https://wa.me/85212345678" class="btn btn-outline" style="border-color: white; color: white;">واتساب</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>لوفينغ هومز</h4>
+                    <p>فندق الكلاب الفاخر في هونج كونج، نوفر رعاية استثنائية وحصرية لكلبك العزيز.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="facilities.html">المرافق</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="facilities.html">صالة الحلاقة</a></li>
+                        <li><a href="facilities.html">الأجنحة الفاخرة</a></li>
+                        <li><a href="facilities.html">المراعي الخارجية</a></li>
+                        <li><a href="facilities.html">الرعاية البيطرية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>اتصل بنا</h4>
+                    <p>📍 هونج كونج - سنترال - برج سنترال</p>
+                    <p>📞 +٨٥٢ ١٢٣٤ ٥٦٧٨</p>
+                    <p>✉️ info@lovinghomes.hk</p>
+                    <p>🕐 الاستقبال ٢٤ ساعة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© ٢٠٢٤ لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اتصل بفندق لوفينغ هومز - حجز، استفسارات، دعم. نحن متواجدون على مدار الساعة">
+    <meta name="keywords" content="اتصل بنا,حجز فندق كلاب,تواصل معنا,support loving homes,hong kong dog hotel contact">
+    <title>اتصل بنا - لوفينغ هومز</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="accessibility-toolbar">
+        <button class="accessibility-btn" id="text-increase" title="تكبير النص">أ+</button>
+        <button class="accessibility-btn" id="text-decrease" title="تصغير النص">أ-</button>
+        <button class="accessibility-btn" id="text-reset" title="إعادة تعيين">↺</button>
+        <button class="accessibility-btn screen-reader" id="screen-reader" title="القارئ الصوتي">🔊</button>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🐾</div>
+                <span class="logo-text">لوفينغ هومز</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="facilities.html" class="nav-link">المرافق</a></li>
+                    <li><a href="packages.html" class="nav-link">الباقات</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="showroom.html" class="nav-link">المعرض</a></li>
+                    <li><a href="faqs.html" class="nav-link">الأسئلة الشائعة</a></li>
+                    <li><a href="help.html" class="nav-link">المساعدة</a></li>
+                    <li><a href="contact.html" class="nav-link active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" title="تبديل الوضع">🌙</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">اتصل بنا</h1>
+            <p style="font-size: 1.3rem; margin-top: 1rem;">نحن هنا لمساعدتك في أي وقت</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-cards">
+                <div class="contact-card scroll-animate hover-lift">
+                    <div class="contact-card-icon">📞</div>
+                    <h4>الهاتف</h4>
+                    <p>+٨٥٢ ١٢٣٤ ٥٦٧٨</p>
+                    <p>+٨٥٢ ٨٧٦٥ ٤٣٢١</p>
+                </div>
+                
+                <div class="contact-card scroll-animate hover-lift">
+                    <div class="contact-card-icon">✉️</div>
+                    <h4>البريد الإلكتروني</h4>
+                    <p>info@lovinghomes.hk</p>
+                    <p>support@lovinghomes.hk</p>
+                </div>
+                
+                <div class="contact-card scroll-animate hover-lift">
+                    <div class="contact-card-icon">📍</div>
+                    <h4>العنوان</h4>
+                    <p>هونج كونج - سنترال</p>
+                    <p>برج سنترال، الطابق ١٥</p>
+                </div>
+                
+                <div class="contact-card scroll-animate hover-lift">
+                    <div class="contact-card-icon">🕐</div>
+                    <h4>أوقات العمل</h4>
+                    <p>الاستقبال: ٢٤ ساعة</p>
+                    <p>الزيارات: ٨ص - ٨م</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">راسلنا</h2>
+                <p class="section-subtitle">املأ النموذج وسيتواصل معك فريقنا</p>
+            </div>
+            
+            <div class="contact-form-section">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="أدخل رقم هاتفك">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني (اختياري)</label>
+                        <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="inquiry">نوع الاستفسار *</label>
+                        <select id="inquiry" name="inquiry" required>
+                            <option value="">اختر نوع الاستفسار</option>
+                            <option value="booking">حجز</option>
+                            <option value="packages">استفسار عن الباقات</option>
+                            <option value="facilities">استفسار عن المرافق</option>
+                            <option value="complaint">شكوى أو اقتراح</option>
+                            <option value="other">أخرى</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">الرسالة *</label>
+                        <textarea id="message" name="message" required placeholder="اكتب رسالتك هنا..."></textarea>
+                    </div>
+                    
+                    <div class="form-group form-checkbox">
+                        <input type="checkbox" id="privacy" required>
+                        <label for="privacy">أوافق على سياسة الخصوصية</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">موقعنا</h2>
+                <p class="section-subtitle">زُرنا في هونج كونج</p>
+            </div>
+            
+            <div class="map-container scroll-animate">
+                🗺️
+            </div>
+            
+            <div class="map-buttons">
+                <a href="https://maps.google.com" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-directions"></i> الحصول على الاتجاهات
+                </a>
+                <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="border-color: var(--primary-color); color: var(--primary-color);">
+                    <i class="fas fa-expand"></i> عرض أكبر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">حجز سريع</h2>
+                <p class="section-subtitle">احجز بسرعة وسنؤكد معك</p>
+            </div>
+            
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form class="booking-form" id="booking-form">
+                    <div class="form-group">
+                        <label for="booking-name">الاسم *</label>
+                        <input type="text" id="booking-name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-phone">رقم الهاتف *</label>
+                        <input type="tel" id="booking-phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-date">تاريخ الحجز *</label>
+                        <input type="date" id="booking-date" name="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-days">عدد الأيام *</label>
+                        <input type="number" id="booking-days" name="days" min="1" required placeholder="عدد الأيام">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-package">الباقة المطلوبة</label>
+                        <select id="booking-package" name="package">
+                            <option value="">اختر الباقة</option>
+                            <option value="daily">الباقة اليومية - ٨٩$/يوم</option>
+                            <option value="classic">الباقة الكلاسيكية - ١٤٩$/يوم</option>
+                            <option value="premium">الباقة المميزة - ٢٤٩$/يوم</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">
+                        <i class="fas fa-calendar-check"></i> إرسال طلب الحجز
+                    </button>
+                    
+                    <p style="text-align: center; margin-top: 1rem; color: var(--text-light); font-size: 0.9rem;">
+                        سيتم تأكيد الحجز بعد التواصل معك
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <div class="scroll-animate">
+                <h3>تواصل معنا مباشرة</h3>
+                <div class="social-buttons" style="margin-top: 1.5rem;">
+                    <a href="https://wa.me/85212345678" class="social-btn social-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="tel:+85212345678" class="social-btn social-phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#" class="social-btn social-facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-btn social-instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn social-youtube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">فريق الدعم</h2>
+                <p class="section-subtitle">تواصل مباشرة مع أعضاء فريقنا</p>
+            </div>
+            
+            <div class="support-grid">
+                <div class="support-member scroll-animate hover-lift">
+                    <div class="support-avatar">👨‍⚕️</div>
+                    <h4>د. أحمد السعيد</h4>
+                    <p style="color: var(--primary-color);">المؤسس والرئيس التنفيذي</p>
+                    <a href="tel:+85212345678" class="btn btn-outline" style="margin-top: 1rem; padding: 8px 16px; font-size: 0.9rem;">
+                        <i class="fas fa-phone"></i> اتصال مباشر
+                    </a>
+                </div>
+                
+                <div class="support-member scroll-animate hover-lift">
+                    <div class="support-avatar">👩‍⚕️</div>
+                    <h4>سارة لي</h4>
+                    <p style="color: var(--primary-color);">مديرة الرعاية البيطرية</p>
+                    <a href="tel:+85212345679" class="btn btn-outline" style="margin-top: 1rem; padding: 8px 16px; font-size: 0.9rem;">
+                        <i class="fas fa-phone"></i> اتصال مباشر
+                    </a>
+                </div>
+                
+                <div class="support-member scroll-animate hover-lift">
+                    <div class="support-avatar">👨‍🔧</div>
+                    <h4>مايكل وونغ</h4>
+                    <p style="color: var(--primary-color);">مدير المرافق</p>
+                    <a href="tel:+85212345680" class="btn btn-outline" style="margin-top: 1rem; padding: 8px 16px; font-size: 0.9rem;">
+                        <i class="fas fa-phone"></i> اتصال مباشر
+                    </a>
+                </div>
+                
+                <div class="support-member scroll-animate hover-lift">
+                    <div class="support-avatar">👩‍营养</div>
+                    <h4>لينا تشن</h4>
+                    <p style="color: var(--primary-color);">أخصائية التغذية</p>
+                    <a href="tel:+85212345681" class="btn btn-outline" style="margin-top: 1rem; padding: 8px 16px; font-size: 0.9rem;">
+                        <i class="fas fa-phone"></i> اتصال مباشر
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <div class="scroll-animate">
+                <h3>لديك أسئلة؟</h3>
+                <p style="margin-bottom: 1.5rem;">تفقد الأسئلة الشائعة，或许 تجد إجابة لأسئلتك</p>
+                <a href="faqs.html" class="btn btn-primary">
+                    <i class="fas fa-question-circle"></i> الأسئلة الشائعة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>لوفينغ هومز</h4>
+                    <p>فندق الكلاب الفاخر في هونج كونج، نوفر رعاية استثنائية وحصرية لكلبك العزيز.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="facilities.html">المرافق</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="facilities.html">صالة الحلاقة</a></li>
+                        <li><a href="facilities.html">الأجنحة الفاخرة</a></li>
+                        <li><a href="facilities.html">المراعي الخارجية</a></li>
+                        <li><a href="facilities.html">الرعاية البيطرية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>اتصل بنا</h4>
+                    <p>📍 هونج كونج - سنترال - برج سنترال</p>
+                    <p>📞 +٨٥٢ ١٢٣٤ ٥٦٧٨</p>
+                    <p>✉️ info@lovinghomes.hk</p>
+                    <p>🕐 الاستقبال ٢٤ ساعة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© ٢٠٢٤ لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

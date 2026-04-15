@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="باقات فندق لوفينغ هومز - باقات متنوعة تناسب جميع الاحتياجات والميزانيات">
+    <meta name="keywords" content="باقات فندق كلاب,حجز فندق كلاب,باقة الكلاسيكية,باقة المميزة,إقامة طويلة كلاب">
+    <title>الباقات - لوفينغ هومز</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="accessibility-toolbar">
+        <button class="accessibility-btn" id="text-increase" title="تكبير النص">أ+</button>
+        <button class="accessibility-btn" id="text-decrease" title="تصغير النص">أ-</button>
+        <button class="accessibility-btn" id="text-reset" title="إعادة تعيين">↺</button>
+        <button class="accessibility-btn screen-reader" id="screen-reader" title="القارئ الصوتي">🔊</button>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🐾</div>
+                <span class="logo-text">لوفينغ هومز</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="facilities.html" class="nav-link">المرافق</a></li>
+                    <li><a href="packages.html" class="nav-link active">الباقات</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="showroom.html" class="nav-link">المعرض</a></li>
+                    <li><a href="faqs.html" class="nav-link">الأسئلة الشائعة</a></li>
+                    <li><a href="help.html" class="nav-link">المساعدة</a></li>
+                    <li><a href="contact.html" class="nav-link">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" title="تبديل الوضع">🌙</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">باقاتنا المميزة</h1>
+            <p style="font-size: 1.3rem; margin-top: 1rem;">اختر الباقة المثالية لكلبك</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="packages-grid">
+                <div class="package-card scroll-animate hover-lift">
+                    <div class="package-icon">☀️</div>
+                    <h3 class="package-name">الباقة اليومية</h3>
+                    <div class="package-price">٨٩ دولار / يوم</div>
+                    <ul class="package-features">
+                        <li>نشاطان اثنان (لعب خارجي ومسار رشاقة)</li>
+                        <li>منطقة لعب خارجية آمنة</li>
+                        <li>وجبات صحية (وجبتان)</li>
+                        <li>مياه نقية متوفرة طوال اليوم</li>
+                        <li>إشراف متخصص أثناء اللعب</li>
+                        <li class="excluded">لا تشمل صوراً يومية</li>
+                        <li class="excluded">لا تشمل جلسات حلاقة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">اختر الباقة</a>
+                </div>
+                
+                <div class="package-card featured scroll-animate hover-lift">
+                    <div class="package-icon">⭐</div>
+                    <h3 class="package-name">الباقة الكلاسيكية</h3>
+                    <div class="package-price">١٤٩ دولار / يوم</div>
+                    <ul class="package-features">
+                        <li>٣ أنشطة متنوعة</li>
+                        <li>حظيرة لعب داخلية</li>
+                        <li>جلسة حلاقة وتنظيف كاملة</li>
+                        <li>وجبات شهية (٣ وجبات)</li>
+                        <li>مكافآت صحية يومياً</li>
+                        <li>تحديثات بالصور مرتين في الأسبوع</li>
+                        <li>غرفة مع تدفئة أرضية</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-accent">اختر الباقة</a>
+                </div>
+                
+                <div class="package-card scroll-animate hover-lift">
+                    <div class="package-icon">👑</div>
+                    <h3 class="package-name">الباقة المميزة</h3>
+                    <div class="package-price">٢٤٩ دولار / يوم</div>
+                    <ul class="package-features">
+                        <li>٤ أنشطة حصرية</li>
+                        <li>مساحة عشب خاصة</li>
+                        <li>تحديثات صور وفيديو يومية</li>
+                        <li>مكافآت وهدايا خاصة</li>
+                        <li>جلسة سبا كاملة يومياً</li>
+                        <li>تقرير صحي يومي</li>
+                        <li>كاميرا مباشرة في الغرفة</li>
+                        <li>وجبات ذواقة من أشهر الطهاة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-gold">اختر الباقة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">باقات الإقامة الطويلة</h2>
+                <p class="section-subtitle">وفر المزيد مع باقات الإقامة الطويلة</p>
+            </div>
+            
+            <div class="long-stay-grid">
+                <div class="long-stay-card scroll-animate hover-lift">
+                    <div class="long-stay-duration">باقة مخصصة</div>
+                    <div class="long-stay-price">حسب الطلب</div>
+                    <div class="long-stay-save">خدمات مخصصة بالكامل</div>
+                    <ul class="package-features">
+                        <li>اختر مدة الإقامة</li>
+                        <li>حدد الخدمات المطلوبة</li>
+                        <li>خطة تغذية مخصصة</li>
+                        <li>برنامج أنشطة خاص</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" style="border-color: var(--primary-color); color: var(--primary-color);">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">مقارنة الباقات</h2>
+                <p class="section-subtitle">قارن بين الباقات بسهولة</p>
+            </div>
+            
+            <div class="comparison-table scroll-animate">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الميزة</th>
+                            <th>الباقة اليومية</th>
+                            <th>الباقة الكلاسيكية</th>
+                            <th>الباقة المميزة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>عدد الأنشطة</td>
+                            <td>٢</td>
+                            <td>٣</td>
+                            <td>٤</td>
+                        </tr>
+                        <tr>
+                            <td>منطقة اللعب</td>
+                            <td>خارجية فقط</td>
+                            <td>داخلية وخارجية</td>
+                            <td>خاصة وعامة</td>
+                        </tr>
+                        <tr>
+                            <td>جلسة الحلاقة</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>جلسة السبا</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>عدد الوجبات</td>
+                            <td>٢</td>
+                            <td>٣</td>
+                            <td>٣ + وجبات خاصة</td>
+                        </tr>
+                        <tr>
+                            <td>تحديثات الصور</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td>مرتين في الأسبوع</td>
+                            <td>يومياً</td>
+                        </tr>
+                        <tr>
+                            <td>فيديو مباشر</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>التدفئة الأرضية</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>التقرير الصحي</td>
+                            <td><span class="x-icon">✗</span></td>
+                            <td>أسبوعي</td>
+                            <td>يومي</td>
+                        </tr>
+                        <tr>
+                            <td>الرعاية البيطرية</td>
+                            <td>أساسية</td>
+                            <td>متقدمة</td>
+                            <td>شاملة ٢٤/٧</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--gradient-primary); color: white;">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title" style="color: white;">خصومات إضافية</h2>
+            </div>
+            
+            <div class="stats-grid" style="margin-top: 2rem;">
+                <div class="stat-box scroll-animate">
+                    <div class="stat-gif">🐕</div>
+                    <span class="stat-label">الكلب الثاني</span>
+                    <span class="stat-number" style="font-size: 2rem;">خصم ١٠٪</span>
+                </div>
+                <div class="stat-box scroll-animate">
+                    <div class="stat-gif">🐕🐕</div>
+                    <span class="stat-label">الكلب الثالث</span>
+                    <span class="stat-number" style="font-size: 2rem;">خصم ١٥٪</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <h2 class="scroll-animate">لديك أسئلة حول الباقات؟</h2>
+            <p class="scroll-animate" style="font-size: 1.2rem; margin-bottom: 2rem;">فريقنا جاهز للإجابة على جميع استفساراتك</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary scroll-animate">تواصل معنا</a>
+                <a href="faqs.html" class="btn btn-outline scroll-animate" style="border-color: var(--primary-color); color: var(--primary-color);">الأسئلة الشائعة</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>لوفينغ هومز</h4>
+                    <p>فندق الكلاب الفاخر في هونج كونج، نوفر رعاية استثنائية وحصرية لكلبك العزيز.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="facilities.html">المرافق</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="facilities.html">صالة الحلاقة</a></li>
+                        <li><a href="facilities.html">الأجنحة الفاخرة</a></li>
+                        <li><a href="facilities.html">المراعي الخارجية</a></li>
+                        <li><a href="facilities.html">الرعاية البيطرية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>اتصل بنا</h4>
+                    <p>📍 هونج كونج - سنترال - برج سنترال</p>
+                    <p>📞 +٨٥٢ ١٢٣٤ ٥٦٧٨</p>
+                    <p>✉️ info@lovinghomes.hk</p>
+                    <p>🕐 الاستقبال ٢٤ ساعة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© ٢٠٢٤ لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
